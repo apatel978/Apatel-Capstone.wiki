@@ -1,1 +1,2 @@
-![Fitness App](https://github.com/user-attachments/assets/0ebee281-42cc-472e-89d8-dc01a3f1fc63)
+
+![Fitness App](https://github.com/user-attachments/assets/13957f9f-7c33-46ed-a61e-459e1ab5fc3e)
